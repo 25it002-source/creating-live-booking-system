@@ -1,0 +1,15 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer utilities {
+  .bg-hatched {
+    background-image: repeating-linear-gradient(
+      -45deg,
+      rgba(100, 116, 139, 0.25),
+      rgba(100, 116, 139, 0.25) 4px,
+      rgba(15, 23, 42, 0.6) 4px,
+      rgba(15, 23, 42, 0.6) 8px
+    );
+  }
+}

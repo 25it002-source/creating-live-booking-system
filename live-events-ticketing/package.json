@@ -1,0 +1,17 @@
+{
+  "name": "live-events-ticketing-uc12",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Live Events Ticketing & Venue Seat Reservation Platform (UC-12)",
+  "scripts": {
+    "install:all": "npm --prefix backend install && npm --prefix frontend install",
+    "dev": "concurrently -n API,WEB -c cyan,magenta \"npm --prefix backend run dev\" \"npm --prefix frontend run dev\"",
+    "start": "concurrently -n API,WEB -c cyan,magenta \"npm --prefix backend start\" \"npm --prefix frontend run preview\"",
+    "build": "npm --prefix frontend run build",
+    "seed": "npm --prefix backend run seed",
+    "test:backend": "npm --prefix backend test"
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.0"
+  }
+}
